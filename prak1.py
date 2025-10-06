@@ -1,0 +1,1 @@
+percentage = float(input("MAsukkan persentase nilai siswa: "))
